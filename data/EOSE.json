@@ -10,12 +10,20 @@
     },
     "values": [
         {
+            "datetime": "2026-12-31",
+            "open": "1.64000",
+            "high": "1.67",
+            "low": "1.52020",
+            "close": "1.59850",
+            "volume": "23964824"
+        },
+        {
             "datetime": "2026-12-30",
-            "open": "1.79000",
-            "high": "1.80990",
+            "open": "1.78000",
+            "high": "1.81000",
             "low": "1.63000",
             "close": "1.67000",
-            "volume": "23939930"
+            "volume": "24016000"
         },
         {
             "datetime": "2026-12-29",
@@ -8000,25 +8008,17 @@
             "low": "1.38000",
             "close": "1.48000",
             "volume": "1817700"
-        },
-        {
-            "datetime": "2023-01-05",
-            "open": "1.46000",
-            "high": "1.46000",
-            "low": "1.36000",
-            "close": "1.41000",
-            "volume": "2305700"
         }
     ],
     "status": "ok",
     "calculated": {
-        "current_price": 1.67,
+        "current_price": 1.5985,
         "50_week_moving_average": 1.61,
-        "50_week_moving_average_slope": 0.0233,
-        "50_week_ema": 1.7,
+        "50_week_moving_average_slope": 0.0417,
+        "50_week_ema": 1.72,
         "200_week_moving_average": 4.41,
-        "200_week_moving_average_slope": -1.8254,
-        "200_week_ema": 2.52,
+        "200_week_moving_average_slope": -1.8042,
+        "200_week_ema": 2.51,
         "fibonacci_levels": {
             "0.0%": 19.86,
             "23.6%": 15.32,
@@ -8032,11 +8032,11 @@
             "200.0%": -18.64,
             "261.8%": -30.54
         },
-        "rsi": 44.86,
+        "rsi": 47.74,
         "macd": {
             "macd_line": 0.09,
-            "signal_line": -0.02,
-            "histogram": 0.11
+            "signal_line": -0.05,
+            "histogram": 0.14
         },
         "bollinger_bands": {
             "middle_band": 1.45,
@@ -8044,6 +8044,6 @@
             "lower_band": 1.24
         },
         "isInteresting": true,
-        "timestamp": "2026-12-31T01:57:05.941226+00:00"
+        "timestamp": "2027-01-01T02:04:49.825515+00:00"
     }
 }

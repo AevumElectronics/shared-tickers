@@ -10,12 +10,20 @@
     },
     "values": [
         {
+            "datetime": "2026-12-31",
+            "open": "24.31000",
+            "high": "24.48",
+            "low": "23.90000",
+            "close": "24.11000",
+            "volume": "2187694"
+        },
+        {
             "datetime": "2026-12-30",
             "open": "25.44000",
-            "high": "25.53000",
-            "low": "24.25500",
+            "high": "25.54000",
+            "low": "24.25",
             "close": "24.38000",
-            "volume": "3073733"
+            "volume": "3077500"
         },
         {
             "datetime": "2026-12-29",
@@ -8000,50 +8008,42 @@
             "low": "2.47500",
             "close": "2.55000",
             "volume": "775600"
-        },
-        {
-            "datetime": "2023-01-05",
-            "open": "2.58000",
-            "high": "2.59000",
-            "low": "2.45300",
-            "close": "2.57000",
-            "volume": "1007700"
         }
     ],
     "status": "ok",
     "calculated": {
-        "current_price": 24.38,
-        "50_week_moving_average": 28.14,
-        "50_week_moving_average_slope": -24.1042,
-        "50_week_ema": 4.19,
-        "200_week_moving_average": 15.72,
-        "200_week_moving_average_slope": -20.2142,
+        "current_price": 24.11,
+        "50_week_moving_average": 27.95,
+        "50_week_moving_average_slope": -23.8972,
+        "50_week_ema": 4.18,
+        "200_week_moving_average": 15.75,
+        "200_week_moving_average_slope": -20.2552,
         "200_week_ema": 6.33,
         "fibonacci_levels": {
             "0.0%": 38.5,
-            "23.6%": 29.99,
-            "38.2%": 24.73,
-            "50.0%": 20.48,
-            "61.8%": 16.22,
-            "100.0%": 2.45,
-            "123.6%": -6.05,
-            "138.2%": -11.32,
-            "161.8%": -19.82,
-            "200.0%": -33.59,
-            "261.8%": -55.87
+            "23.6%": 30.0,
+            "38.2%": 24.74,
+            "50.0%": 20.49,
+            "61.8%": 16.24,
+            "100.0%": 2.48,
+            "123.6%": -6.03,
+            "138.2%": -11.29,
+            "161.8%": -19.79,
+            "200.0%": -33.55,
+            "261.8%": -55.81
         },
-        "rsi": 27.21,
+        "rsi": 26.45,
         "macd": {
-            "macd_line": -0.56,
-            "signal_line": -0.9,
-            "histogram": 0.34
+            "macd_line": -0.66,
+            "signal_line": -0.93,
+            "histogram": 0.27
         },
         "bollinger_bands": {
-            "middle_band": 3.14,
-            "upper_band": 3.96,
-            "lower_band": 2.32
+            "middle_band": 3.2,
+            "upper_band": 4.04,
+            "lower_band": 2.36
         },
         "isInteresting": true,
-        "timestamp": "2026-12-31T01:55:54.345804+00:00"
+        "timestamp": "2027-01-01T02:04:48.369905+00:00"
     }
 }
